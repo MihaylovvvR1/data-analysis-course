@@ -8,14 +8,3 @@
 | 28 ноября 2026 | [Исследовательский анализ](practice_eda.ipynb). Сводка пропусков по исходам |
 | 5 декабря 2026 | [Графики и устойчивость вывода](practice_05_12.ipynb). Три графика и проверка по сумме кредита |
 | 12 декабря 2026 | [SQLite и pandas](practice_12_12.ipynb). Сверка долей и прямой подсчёт для отказов |
-
-## Запуск
-
-В окружении Python 3.12 выполните из корня репозитория:
-
-```bash
-python -m pip install -r requirements.txt matplotlib==3.10.8
-python -m jupyter lab
-```
-
-В JupyterLab откройте нужный ноутбук в папке `project`. Выберите ядро этого окружения и запустите все ячейки сверху вниз. Рабочая папка ядра должна быть `project`. Ноутбуки читают [общий CSV](../lessons/03-table-transformations/data/decisions.csv) по пути `../lessons/03-table-transformations/data/decisions.csv`.
